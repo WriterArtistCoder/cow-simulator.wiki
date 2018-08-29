@@ -1,0 +1,1 @@
+Welcome to CowSim wiki! This is a wiki of both the game and how to download and use it.
