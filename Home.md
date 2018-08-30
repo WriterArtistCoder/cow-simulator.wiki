@@ -1,1 +1,2 @@
 Welcome to CowSim wiki! This is a wiki of both the game and how to download and use it.
+To donwload the game go to Code > Releases and download CowSim.jar from the latest release. Open that and you're good to go!
