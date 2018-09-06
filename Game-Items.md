@@ -1,0 +1,2 @@
+## Cows and Milk
+Cows are items acquirable for $100 each, by clicking the cow with plus button. Cows can also be sold for $50 each, by clicking the cow with minus button. A dairy farm with a single cow is 2% likely to produce a gallon of milk every decisecond, which can be sold using the milk with minus button. Multiple cows produce this much milk every decisecond, x being the number of cows and y being a random number between 0 and 1 generated every decisecond: _y - 0.98^x_
