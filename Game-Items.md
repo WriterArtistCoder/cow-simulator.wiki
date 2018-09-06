@@ -1,3 +1,5 @@
+# Game Items
+Game items are all items that are possible to acquire multiple of in one session.
 ## Money and Bills
 Money is an item acquirable by selling cows or milk. It is spent on cows or bills, a charge of $20 required to be paid every minute. The cows will not generate milk for the time that the charge is not paid.
 ## Cows and Milk
