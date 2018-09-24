@@ -6,6 +6,6 @@ Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/re
 Click the floppy disk button to show the game address, a representation of the game at that decisecond. It can be copied to the clipboard.
 ## Starting the Game
 ### Creating a Game
-To create a new game, launch the .jar or .app and click "New game". (This text will appear when you hover over the button.)
+To create a new game, launch the .jar and click "New game". (This text will appear when you hover over the button.)
 ### Importing a Game
-To import a saved game, launch the .jar or .app and click "Import game". (This text will appear when you hover over the button.) Then input the address.
+To import a saved game, launch the .jar and click "Import game". (This text will appear when you hover over the button.) Then input the address.
