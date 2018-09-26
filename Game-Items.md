@@ -7,4 +7,4 @@ Cows are items acquirable for $100 each, by clicking the "Buy cows" button. Cows
 ### Farm Points and Farm Levels
 Farm points are experience points acquired by buying cows (+20pts per cow) or selling milk (+2pts per sell, no matter the amount sold). There are 250pts in a farm level.
 ### Farmers
-Farmers for hire is a feature that unlocks at Farm Level 2. It can be purchased for $50 and when purchased automates milk selling and bill paying.
+Farmers for hire is a feature that unlocks at Farm Level 2. It can be purchased for $50 and when purchased automates milk selling and bill paying. Farmers are not a game item since they can only be hired or unemployed, not incremented.
