@@ -7,9 +7,9 @@ Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/re
 ## As a MacOS X application
 Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/releases/latest) and download CowSim.tar.gz. Uncompress that and it will create a CowSim application. Then open the application, and you're good to go!  
 # Launching the Game
-To start the game, open CowSim.jar (see Downloading the Game for how to get that file).  
+To start the game, open CowSim.jar or the CowSim app (see Downloading the Game for how to get that file).  
 # Updating the Game
-If a shiny new update is available, a dialog will show when you launch the game asking if you want to update the game. Click "Yes", and it will download to your default browser's selected Downloads Folder.  
+If a shiny new update is available, a dialog will show when you launch the game asking if you want to update the game. Click "Yes", and a CowSim.jar file will download to your default browser's selected Downloads Folder.  
 # Saving the Game
 Click the "Save game" button to show the game address, a representation of the game at that decisecond. Click "Yes" for Save as .cowsim (You might be asked to choose the filename), then you can quit to the title screen. Alternatively, click the "X", click "Yes", then "Yes" again. You might be asked to choose the filename.  
 # Creating a Game
