@@ -6,7 +6,7 @@ Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/re
 # Launching the Game
 To start the game, open CowSim.jar (see Downloading the Game for how to get that file).  
 # Saving the Game
-Click the "Save game" button to show the game address, a representation of the game at that decisecond. Click "Yes" for Save as .cowsim, then you can quit to the title screen. Alternatively, click the "X", click "Yes", then "Yes" for Save as .cowsim.  
+Click the "Save game" button to show the game address, a representation of the game at that decisecond. Click "Yes" for Save as .cowsim (You might be asked to choose the filename), then you can quit to the title screen. Alternatively, click the "X", click "Yes", then "Yes" again. You might be asked to choose the filename.  
 # Creating a Game
 ## From Scratch
 To create a new game, launch the .jar and click "New game".  
