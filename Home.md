@@ -8,6 +8,7 @@ To start the game, open CowSim.jar (see Downloading the Game for how to get that
 # Saving the Game
 Click the "Save game" button to show the game address, a representation of the game at that decisecond. It can be copied to the clipboard.  
 # Creating a Game
+## From Scratch
 To create a new game, launch the .jar and click "New game".  
 ## Importing a Text Address
 Start the game and click "Import game from game address". Then input the address.  
