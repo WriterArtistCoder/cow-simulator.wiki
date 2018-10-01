@@ -2,7 +2,10 @@ Welcome to CowSim Wiki! This is a wiki of both the game CowSim: A Dairy Odyssey,
 # Using this Wiki (READ THIS!)
 Most of the instructions on how to open the game are on this page. Hover over the buttons to see which button is the "Save game" button, which is "Sell milk", etc.  
 # Downloading the Game
+## As a .jar
 Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/releases/latest) and download CowSim.jar. Open that and you're good to go!  
+## As a MacOS X application
+Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/releases/latest) and download CowSim.tar.gz. Uncompress that and it will create a CowSim application. Then open the application, and you're good to go!  
 # Launching the Game
 To start the game, open CowSim.jar (see Downloading the Game for how to get that file).  
 # Updating the Game
