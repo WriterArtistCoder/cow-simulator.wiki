@@ -1,4 +1,4 @@
-Welcome to CowSim Wiki! This is a wiki of both the game and how to download and use it.  
+Welcome to CowSim Wiki! This is a wiki of both the game CowSim: A Dairy Odyssey, and how to download and use it.  Note: This game is not a company and does not possess any trademarks.  
 # Using this Wiki (READ THIS!)
 Most of the instructions on how to open the game are on this page. Hover over the buttons to see which button is the "Save game" button, which is "Sell milk", etc.  
 # Downloading the Game
