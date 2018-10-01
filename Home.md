@@ -1,10 +1,12 @@
-Welcome to CowSim Wiki! This is a wiki of both the game CowSim: A Dairy Odyssey, and how to download and use it. Note: This game is not a company and does not possess any trademarks.  
+Welcome to CowSim Wiki! This is a wiki of both the game CowSim: A Dairy Odyssey, and how to use it. Try playing CowSim before reading this wiki, or don't and see if you can figure things out all on your own. Note: This game is not a company and does not possess any trademarks.  
 # Using this Wiki (READ THIS!)
 Most of the instructions on how to open the game are on this page. Hover over the buttons to see which button is the "Save game" button, which is "Sell milk", etc.  
 # Downloading the Game
 Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/releases/latest) and download CowSim.jar. Open that and you're good to go!  
 # Launching the Game
 To start the game, open CowSim.jar (see Downloading the Game for how to get that file).  
+# Updating the Game
+If a shiny new update is available, a dialog will show when you launch the game asking if you want to update the game. Click "Yes", and it will download to your default browser's selected Downloads Folder.  
 # Saving the Game
 Click the "Save game" button to show the game address, a representation of the game at that decisecond. Click "Yes" for Save as .cowsim (You might be asked to choose the filename), then you can quit to the title screen. Alternatively, click the "X", click "Yes", then "Yes" again. You might be asked to choose the filename.  
 # Creating a Game
