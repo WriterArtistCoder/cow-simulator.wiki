@@ -4,8 +4,8 @@ Most of the instructions on how to open the game are on this page. Hover over th
 # Downloading the Game
 ## As a .jar
 Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/releases/latest) and download CowSim.jar. Open that and you're good to go!  
-## As a MacOS X application
-Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/releases/latest) and download CowSim.tar.gz. Uncompress that and it will create a CowSim application. Then open the application, and you're good to go!  
+## As a Mac OS X application
+Go to [the latest release](https://github.com/WriterArtistCoder/cow-simulator/releases/latest) and download CowSim.tar.gz. Uncompress that and it will create a CowSim.app, or CowSim MacOS X application. Then open the application, and you're good to go!  
 # Launching the Game
 To start the game, open CowSim.jar or the CowSim app (see Downloading the Game for how to get that file).  
 # Updating the Game
