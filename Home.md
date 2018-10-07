@@ -12,7 +12,7 @@ To start the game, open CowSim.jar or the CowSim app (see Downloading the Game f
 If a shiny new update is available, a dialog will show when you launch the game asking if you want to update the game. Click "Yes", and a CowSim.jar file will download to your default browser's selected Downloads Folder.  
 # Saving/Closing the Game
 Click the "Save game" button to save the game and return to the title screen. You have the option to save the game and return to the title screen by clicking "YES". You also have the option to lose the progress you have achieved, and only return to the title screen by clicking "NO".  
-You can also click the window's "X". Then you will be asked if you want to save the game by clicking "YES" or lose your progress by clicking "NO". Then the game will close entirely.
+You can also click the window's "X". Then the game will close entirely, without saving.  
 # Creating a Game
 ## From Scratch
 To create a new game, launch the .jar and click "New game".  
